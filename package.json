@@ -1,0 +1,29 @@
+{
+  "name": "servidor-botao-emergencia",
+  "version": "1.0.0",
+  "description": "Backend didatico para um prototipo academico de botao de emergencia residencial com ESP32.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test",
+    "test:esp32": "node tests/testar-esp32.js",
+    "db:migrar": "node scripts/migrar.js",
+    "criar:dispositivo": "node scripts/criar-dispositivo.js"
+  },
+  "keywords": [
+    "esp32",
+    "iot",
+    "express",
+    "prototipo-academico"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-session": "^1.18.2",
+    "pg": "^8.16.3",
+    "resend": "^6.5.2"
+  }
+}

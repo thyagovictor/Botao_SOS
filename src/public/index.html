@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Protótipo do Botão SOS</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="container estreito">
+    <header class="cabecalho">
+      <p class="etiqueta">PROJETO UNIVERSITÁRIO</p>
+      <h1>Protótipo do Botão SOS</h1>
+      <p>Configure e teste um botão residencial usando o código escrito no equipamento.</p>
+      <div class="servidor"><span id="indicador-servidor" class="indicador neutro"></span><span id="texto-servidor">Verificando servidor...</span></div>
+    </header>
+
+    <section class="cartao">
+      <h2>Acessar meu botão</h2>
+      <p>Digite o código de acesso visível. Esse código não é a chave secreta usada pelo ESP32.</p>
+      <form id="form-acesso">
+        <label for="codigo">Código do botão</label>
+        <input id="codigo" name="codigo" placeholder="SOS-7K4P-29QX" autocomplete="off" required>
+        <button type="submit">Acessar botão</button>
+      </form>
+      <p id="mensagem" class="mensagem oculto"></p>
+    </section>
+
+    <p class="aviso">Este sistema é apenas um protótipo universitário e não substitui serviços reais de emergência.</p>
+  </main>
+  <script type="module" src="/script.js"></script>
+</body>
+</html>

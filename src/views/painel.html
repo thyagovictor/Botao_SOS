@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel do Botão SOS</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="container">
+  <header class="cabecalho barra">
+    <div><p class="etiqueta">PAINEL DO DISPOSITIVO</p><h1 id="nome-dispositivo">Botão SOS</h1><p id="resumo-dispositivo">Carregando...</p></div>
+    <button id="sair" class="secundario">Sair</button>
+  </header>
+
+  <p id="mensagem-global" class="mensagem oculto"></p>
+
+  <section class="cartao">
+    <h2>Contatos de emergência</h2>
+    <p>Você pode cadastrar até 5 e-mails. Os alertas são enviados separadamente.</p>
+    <form id="form-contato" class="linha"><input id="novo-email" type="email" placeholder="contato@exemplo.com" required><button>Adicionar</button></form>
+    <div id="lista-contatos"></div>
+  </section>
+
+  <section class="cartao">
+    <h2>Mensagem e localização</h2>
+    <form id="form-configuracao">
+      <label for="mensagem">Mensagem de emergência</label>
+      <textarea id="mensagem" maxlength="500" rows="4" required></textarea>
+      <small><span id="contador">0</span>/500 caracteres</small>
+      <label for="endereco">Endereço</label>
+      <input id="endereco" maxlength="300" required>
+      <div class="grade-dupla">
+        <div><label for="latitude">Latitude (opcional)</label><input id="latitude" type="number" step="any"></div>
+        <div><label for="longitude">Longitude (opcional)</label><input id="longitude" type="number" step="any"></div>
+      </div>
+      <button>Salvar alterações</button>
+    </form>
+  </section>
+
+  <section class="cartao acionar">
+    <h2>Testes do protótipo</h2>
+    <div class="acoes"><button id="testar-email" class="secundario">Enviar e-mail de teste</button><button id="simular-sos" class="sos">Simular acionamento</button></div>
+    <div id="resultado-sos" class="mensagem oculto"></div>
+  </section>
+
+  <section class="cartao">
+    <div class="titulo-historico"><h2>Histórico</h2><button id="atualizar-historico" class="secundario">Atualizar histórico</button></div>
+    <div class="tabela-container"><table><thead><tr><th>Data</th><th>Mensagem/local</th><th>Destinatários</th><th>Status</th><th>Erro</th></tr></thead><tbody id="historico"></tbody></table></div>
+  </section>
+</main>
+<script type="module" src="/painel.js"></script>
+</body>
+</html>
